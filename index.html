@@ -1,0 +1,221 @@
+</style>
+</head>
+<body>
+
+<nav id="main-nav" class="hidden">
+  <div class="nav-logo">kos<span>67</span></div>
+  <div class="nav-links">
+    <a onclick="showPage('home')" id="link-home">Beranda</a>
+    <a onclick="showPage('packages')" id="link-packages">Paket & Layanan</a>
+  </div>
+  <div class="nav-right">
+    <span id="nav-user-name"></span>
+    <button class="btn-logout" onclick="logout()">Keluar</button>
+  </div>
+</nav>
+
+<!-- REGISTER -->
+<div class="page active" id="page-register">
+  <div class="auth-wrap">
+    <div class="auth-split">
+      <div class="auth-brand">
+        <div class="auth-brand-name">kos67<em>RUMAH KEDUAMU</em></div>
+        <p class="auth-tagline">Hunian nyaman dengan sistem digital modern. Temukan ketenangan dan kemudahan dalam satu tempat.</p>
+        <div class="auth-features">
+          <div class="auth-feature">Booking &amp; manajemen kamar digital</div>
+          <div class="auth-feature">Fasilitas terawat &amp; bersih setiap hari</div>
+          <div class="auth-feature">Tagihan transparan &amp; otomatis</div>
+          <div class="auth-feature">Komunitas penghuni yang hangat</div>
+        </div>
+      </div>
+      <div>
+        <div class="form-card">
+          <div class="form-title">Daftar Akun</div>
+          <div class="form-subtitle">Buat akun kos67 Anda sekarang</div>
+          <div class="form-error" id="reg-error"></div>
+          <div class="form-success" id="reg-success"></div>
+          <div class="field"><label>Nama Lengkap</label><input type="text" id="reg-name" placeholder="Nama sesuai KTP"></div>
+          <div class="field"><label>Email</label><input type="email" id="reg-email" placeholder="email@domain.com"></div>
+          <div class="field"><label>No. Telepon</label><input type="text" id="reg-phone" placeholder="08xxxxxxxxxx"></div>
+          <div class="field"><label>Password</label><input type="password" id="reg-pass" placeholder="Minimal 6 karakter"></div>
+          <div class="field"><label>Konfirmasi Password</label><input type="password" id="reg-pass2" placeholder="Ulangi password"></div>
+          <button class="btn btn-primary" style="width:100%;margin-top:4px" onclick="doRegister()">Buat Akun</button>
+          <p class="form-link">Sudah punya akun? <a onclick="showPage('login')">Masuk di sini</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- LOGIN -->
+<div class="page" id="page-login">
+  <div class="auth-wrap">
+    <div class="auth-split">
+      <div class="auth-brand">
+        <div class="auth-brand-name">kos67<em>SELAMAT DATANG</em></div>
+        <p class="auth-tagline">Masuk dan kelola hunian, paket, serta layanan Anda dengan mudah dari mana saja.</p>
+        <div class="auth-features">
+          <div class="auth-feature">Dashboard personal lengkap</div>
+          <div class="auth-feature">Riwayat pembayaran tercatat</div>
+          <div class="auth-feature">Laporan fasilitas instan</div>
+          <div class="auth-feature">Upgrade paket kapan saja</div>
+        </div>
+      </div>
+      <div>
+        <div class="form-card">
+          <div class="form-title">Masuk</div>
+          <div class="form-subtitle">Login ke akun kos67 Anda</div>
+          <div class="form-error" id="login-error"></div>
+          <div class="field"><label>Email</label><input type="email" id="login-email" placeholder="email@domain.com"></div>
+          <div class="field"><label>Password</label><input type="password" id="login-pass" placeholder="Password Anda"></div>
+          <button class="btn btn-primary" style="width:100%;margin-top:4px" onclick="doLogin()">Masuk Sekarang</button>
+          <p class="form-link">Belum punya akun? <a onclick="showPage('register')">Daftar sekarang</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- HOME -->
+<div class="page" id="page-home">
+  <section class="hero">
+    <div class="hero-badge">✦ kos67 — Rumah Keduamu ✦</div>
+    <h1 class="hero-title">Tinggal Nyaman,<br><em>Tanpa Ribet</em></h1>
+    <p class="hero-sub">Kost modern dengan layanan digital penuh. Pilih paket, kelola kamar, dan nikmati fasilitas terbaik di ujung jari Anda.</p>
+    <div class="hero-cta">
+      <button class="btn btn-primary" onclick="showPage('packages')">Lihat Paket</button>
+      <button class="btn btn-outline" onclick="document.getElementById('sec-fitur').scrollIntoView({behavior:'smooth'})">Fitur Kami</button>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num">320+</div><div class="stat-label">PENGHUNI AKTIF</div></div>
+      <div class="stat"><div class="stat-num">98%</div><div class="stat-label">KEPUASAN</div></div>
+      <div class="stat"><div class="stat-num">5</div><div class="stat-label">GEDUNG</div></div>
+      <div class="stat"><div class="stat-num">24/7</div><div class="stat-label">SUPPORT</div></div>
+    </div>
+  </section>
+  <div class="soft-divider"></div>
+  <section class="section" id="sec-fitur">
+    <div class="section-head">
+      <div class="section-tag">Keunggulan</div>
+      <h2 class="section-title">Mengapa Pilih <span>kos67?</span></h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card"><span class="feature-icon">🏠</span><div class="feature-name">Kamar Premium</div><p class="feature-desc">Setiap unit dirancang ergonomis dengan furnitur nyaman, pencahayaan hangat, dan ventilasi optimal.</p></div>
+      <div class="feature-card"><span class="feature-icon">⚡</span><div class="feature-name">Internet Cepat</div><p class="feature-desc">Koneksi fiber optic hingga 300 Mbps. Tidak ada batas data, cocok untuk kerja dan streaming.</p></div>
+      <div class="feature-card"><span class="feature-icon">🔐</span><div class="feature-name">Keamanan 24 Jam</div><p class="feature-desc">CCTV terpantau, kunci digital pintu kamar, dan petugas keamanan sepanjang waktu.</p></div>
+      <div class="feature-card"><span class="feature-icon">🧹</span><div class="feature-name">Bersih &amp; Rapi</div><p class="feature-desc">Layanan kebersihan kamar terjadwal, laundry tersedia, dan area bersama selalu terjaga.</p></div>
+      <div class="feature-card"><span class="feature-icon">📱</span><div class="feature-name">Manajemen Digital</div><p class="feature-desc">Bayar tagihan, ajukan permintaan, dan pantau fasilitas lewat dashboard online Anda.</p></div>
+      <div class="feature-card"><span class="feature-icon">🍽️</span><div class="feature-name">Dapur Bersama</div><p class="feature-desc">Dapur modern dengan peralatan lengkap, lemari es komunal, dan ruang makan nyaman.</p></div>
+    </div>
+  </section>
+  <div class="soft-divider"></div>
+  <section class="section">
+    <div class="section-head">
+      <div class="section-tag">Testimoni</div>
+      <h2 class="section-title">Kata <span>Penghuni Kami</span></h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card"><div class="testi-stars">★★★★★</div><p class="testi-text">"kos67 benar-benar mengubah cara saya tinggal. Semua serba digital, dari bayar tagihan sampai laporan fasilitas. Sangat praktis!"</p><div class="testi-author"><div class="testi-avatar">AR</div><div><div class="testi-name">Arif Rachman</div><div class="testi-role">Software Engineer · Paket Pro</div></div></div></div>
+      <div class="testi-card"><div class="testi-stars">★★★★★</div><p class="testi-text">"Internetnya ngebut, kamarnya bersih dan rapi. Lingkungan sangat nyaman dan aman. Sudah 1 tahun di sini dan tidak mau pindah."</p><div class="testi-author"><div class="testi-avatar">DL</div><div><div class="testi-name">Dina Larasati</div><div class="testi-role">Content Creator · Paket Elite</div></div></div></div>
+      <div class="testi-card"><div class="testi-stars">★★★★☆</div><p class="testi-text">"Sebagai mahasiswa, Paket Basic sudah lebih dari cukup. Fasilitas bersama terjaga baik dan lokasinya sangat strategis."</p><div class="testi-author"><div class="testi-avatar">BW</div><div><div class="testi-name">Bagas Wicaksono</div><div class="testi-role">Mahasiswa · Paket Basic</div></div></div></div>
+    </div>
+  </section>
+  <footer>
+    <div class="logo">kos67</div>
+    <span>© 2025 kos67. Hak cipta dilindungi.</span>
+    <span>Jl. Kenangan No.67, Palembang</span>
+  </footer>
+</div>
+
+<!-- PACKAGES -->
+<div class="page" id="page-packages">
+  <div class="pkg-page-wrap">
+    <div class="welcome-bar">
+      <div>
+        <div class="welcome-text">Paket &amp; <span>Layanan</span></div>
+        <div class="welcome-sub">Pilih paket yang paling sesuai dengan kebutuhan Anda</div>
+      </div>
+      <div id="pkg-status-pill" class="status-pill inactive">Belum Ada Paket</div>
+    </div>
+    <div class="info-grid">
+      <div class="info-tile"><div class="info-tile-label">Status Penghuni</div><div class="info-tile-val" id="di-status">—</div></div>
+      <div class="info-tile"><div class="info-tile-label">Nomor Kamar</div><div class="info-tile-val" id="di-room">—</div></div>
+      <div class="info-tile"><div class="info-tile-label">Tagihan Bulan Ini</div><div class="info-tile-val" id="di-bill">—</div></div>
+      <div class="info-tile"><div class="info-tile-label">Jatuh Tempo</div><div class="info-tile-val" id="di-due">—</div></div>
+    </div>
+    <div id="dash-no-pkg" class="no-pkg-card">
+      <div class="no-pkg-icon">🏡</div>
+      <p>Anda belum memiliki paket aktif.<br>Pilih salah satu paket di bawah untuk mulai menikmati layanan kos67.</p>
+    </div>
+    <div id="dash-pkg-detail" class="pkg-detail-card hidden">
+      <div class="pkg-detail-left">
+        <div class="pkg-detail-tag">✦ PAKET AKTIF ANDA</div>
+        <div class="pkg-detail-name" id="dd-name"></div>
+        <div class="pkg-detail-price" id="dd-price"></div>
+        <button class="btn btn-outline" style="font-size:.82rem;padding:9px 22px" onclick="cancelPackage()">Batalkan Paket</button>
+      </div>
+      <div class="pkg-detail-right" id="dd-features"></div>
+    </div>
+    <div class="section-head" style="margin-top:20px">
+      <div class="section-tag">Pilihan Paket</div>
+      <h2 class="section-title">Temukan Paket <span>Idealmu</span></h2>
+    </div>
+    <div class="packages-grid">
+      <div class="pkg-card">
+        <div class="pkg-tier">TIER 01</div>
+        <div class="pkg-name">Basic</div>
+        <div class="pkg-price"><span class="amount">Rp 1,2 Jt</span><span class="period">/ bulan</span></div>
+        <ul class="pkg-list">
+          <li class="included">Kamar standar (3×4m)</li>
+          <li class="included">Internet 20 Mbps</li>
+          <li class="included">Keamanan 24 jam</li>
+          <li class="included">Dapur bersama</li>
+          <li class="excluded">Kamar mandi dalam</li>
+          <li class="excluded">Laundry gratis</li>
+          <li class="excluded">AC inverter</li>
+          <li class="excluded">Parkir kendaraan</li>
+        </ul>
+        <button class="btn btn-outline" style="width:100%" onclick="selectPackage('Basic','Rp 1,2 Jt')">Pilih Paket</button>
+      </div>
+      <div class="pkg-card featured">
+        <div class="pkg-tier">TIER 02</div>
+        <div class="pkg-name">Pro</div>
+        <div class="pkg-price"><span class="amount">Rp 2,1 Jt</span><span class="period">/ bulan</span></div>
+        <ul class="pkg-list">
+          <li class="included">Kamar premium (4×5m)</li>
+          <li class="included">Internet 100 Mbps</li>
+          <li class="included">Keamanan 24 jam</li>
+          <li class="included">Dapur bersama</li>
+          <li class="included">Kamar mandi dalam</li>
+          <li class="included">Laundry 2x/bulan</li>
+          <li class="included">AC inverter</li>
+          <li class="excluded">Parkir kendaraan</li>
+        </ul>
+        <button class="btn btn-primary" style="width:100%" onclick="selectPackage('Pro','Rp 2,1 Jt')">Pilih Paket</button>
+      </div>
+      <div class="pkg-card">
+        <div class="pkg-tier">TIER 03</div>
+        <div class="pkg-name">Elite</div>
+        <div class="pkg-price"><span class="amount">Rp 3,5 Jt</span><span class="period">/ bulan</span></div>
+        <ul class="pkg-list">
+          <li class="included">Suite corner (5×6m)</li>
+          <li class="included">Internet 300 Mbps</li>
+          <li class="included">Keamanan 24 jam</li>
+          <li class="included">Dapur bersama</li>
+          <li class="included">Kamar mandi dalam</li>
+          <li class="included">Laundry tak terbatas</li>
+          <li class="included">AC inverter</li>
+          <li class="included">Parkir kendaraan</li>
+        </ul>
+        <button class="btn btn-sage" style="width:100%" onclick="selectPackage('Elite','Rp 3,5 Jt')">Pilih Paket</button>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <div class="logo">kos67</div>
+    <span>© 2025 kos67. Hak cipta dilindungi.</span>
+    <span>Jl. Kenangan No.67, Palembang</span>
+  </footer>
+</div>
+<link rel="stylesheet" href="./style.css">
+<script src="script.js"></script>
